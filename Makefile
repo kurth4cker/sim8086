@@ -15,4 +15,4 @@ clean:
 
 .SUFFIXES: .asm .bin
 .asm.bin:
-	$(AS) $<
+	$(AS) -o $@ $<
